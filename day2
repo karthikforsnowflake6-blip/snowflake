@@ -379,3 +379,13 @@ Why do we use Snowflake instead of traditional RDBMS?
 Snowflake is a cloud-based data platform designed for large-scale data storage and analytics. It separates storage and compute, supports flexible scalability, provides automatic infrastructure management, and supports structured and semi-structured data. It also offers features such as Time Travel and secure data sharing.
 
 Important: Traditional RDBMS is not outdated or useless. It is still widely used for transactional applications (OLTP). Snowflake is particularly useful for analytical workloads (OLAP), data warehousing and large-scale data analytics.
+
+
+
+
+Cloud Provider vs Data Warehouse
+Cloud Provider	Data Warehouse Service
+AWS	Amazon Redshift
+Microsoft Azure	Azure Synapse Analytics
+Google Cloud (GCP)	Google BigQuery
+Snowflake	Snowflake
