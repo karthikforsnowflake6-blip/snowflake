@@ -169,3 +169,28 @@ Key Points:
 - Each micro-partition typically contains 50 MB to 500 MB of uncompressed data.
 - A table's data is stored across multiple micro-partitions.
 - Micro-partition metadata helps Snowflake identify the required data and improve query performance.
+
+
+
+What is Uncompressed Data?
+Definition:
+
+Uncompressed data refers to the original size of data before applying compression.
+
+Example:
+
+Consider an Employee table containing 1 lakh records.
+- Before compression (Uncompressed Data): 500 MB
+- After compression (Compressed Data): 200 MB
+Original Data
+     |
+     v
+   500 MB
+(Uncompressed)
+     |
+     v
+  Compression
+     |
+     v
+   200 MB
+ (Compressed)
