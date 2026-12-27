@@ -398,7 +398,7 @@ Users can suspend the Virtual Warehouse when it is not needed, avoiding unnecess
 
 Simple Meaning: Pay only for what you use.
 
-Edition	Time Travel Period	Fail-safe
-Standard	1 Day	7 Days
-Enterprise	Up to 90 Days	7 Days
-Business Critical	Up to 90 Days	7 Days
+Edition     	  Time Travel Period	Fail-safe
+Standard	        1 Day              	7 Days
+Enterprise	        Up to 90 Days	    7 Days
+Business Critical   Up to 90 Days      	7 Days
