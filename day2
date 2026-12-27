@@ -46,6 +46,17 @@ What are the layers of Snowflake Architecture?
 2)Compute Layer
 3)Storage Layer
 
+Storage Layer
+Stores Data
+Actual data store
+
+Compute Layer
+Processes Data
+Queries execute
+
+Services Layer
+Manages Everything
+Security, metadata, optimization
 
 
 Snowflake Architecture Layers
