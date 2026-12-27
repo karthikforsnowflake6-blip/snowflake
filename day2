@@ -34,9 +34,9 @@ What is Table?
 
 EMPLOYEE Table
 EMPNO	ENAME	SALARY
-101	Arun	25000
-102	Ravi	30000
-103	Priya	35000
+101 	Arun	25000
+102	    Ravi 	30000
+103	    Priya	35000
 
 A table stores actual business data in rows and columns.
 
