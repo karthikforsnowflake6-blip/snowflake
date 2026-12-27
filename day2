@@ -125,10 +125,10 @@ Definition:
 Snowflake stores data internally in a compressed columnar format. This improves query performance by allowing Snowflake to read only the required columns instead of reading all columns.
 Example
 Consider an Employee table containing 100 columns and 10 lakh employee records.
-EMP_ID	NAME	CITY	SALARY	DEPT
-101	Arun	Chennai	30000	IT
-102	Ravi	Bangalore	40000	HR
-103	Priya	Chennai	50000	IT
+EMP_ID	NAME	CITY	    SALARY	 DEPT
+101	Arun	    Chennai  	30000	  IT
+102	Ravi	    Bangalore	40000	  HR
+103	Priya	    Chennai	    50000	  IT
 Scenario: We need to retrieve only the CITY column.
 SELECT CITY
 FROM EMPLOYEE
