@@ -384,8 +384,8 @@ Important: Traditional RDBMS is not outdated or useless. It is still widely used
 
 
 Cloud Provider vs Data Warehouse
-Cloud Provider	Data Warehouse Service
-AWS	Amazon Redshift
-Microsoft Azure	Azure Synapse Analytics
-Google Cloud (GCP)	Google BigQuery
-Snowflake	Snowflake
+Cloud Provider	   Data Warehouse Service
+AWS	               Amazon Redshift
+Microsoft Azure	   Azure Synapse Analytics
+Google Cloud (GCP) Google BigQuery
+Snowflake	       Snowflake
