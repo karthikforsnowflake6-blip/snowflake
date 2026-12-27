@@ -319,3 +319,63 @@ Use Cases:
 - Power BI dashboards.
 - Reporting workloads.
 - High concurrent query workloads.
+
+
+3. Main Differences
+Feature	Traditional RDBMS	Snowflake
+Deployment	On-premises or Cloud	Cloud-based
+Storage & Compute	Generally coupled	Separated
+Scaling	May require hardware upgrades	Flexible scaling
+Infrastructure	Often managed by company	Managed by Snowflake
+Data Storage	Row-oriented in many systems	Columnar storage
+Concurrent Queries	Depends on server capacity and configuration	Multi-cluster scaling support
+Maintenance	More DBA / infrastructure work	Less infrastructure management
+Pricing	Depends on license and infrastructure	Consumption-based pricing
+4. Why Snowflake? (Advantages)
+1. Separation of Storage and Compute
+
+Storage and Compute are independent. We can scale compute without changing storage.
+
+2. Scalability
+
+Supports Vertical Scaling and Horizontal Scaling.
+
+3. Cloud-Based
+
+No need to maintain our own physical database servers for Snowflake.
+
+4. Data Sharing
+
+Allows secure sharing of data with other Snowflake accounts without making traditional copies for every consumer.
+
+5. Semi-Structured Data Support
+
+Supports formats such as JSON, Avro, Parquet and XML.
+
+6. Time Travel
+
+Allows us to access historical data and recover accidentally deleted or modified data within the retention period.
+
+7. Automatic Maintenance
+
+Snowflake manages infrastructure tasks such as storage optimization and maintenance.
+5. Real-Time Company Example
+Imagine an e-commerce company.
+
+It has:
+- 10 million customers.
+- 5 million products.
+- Millions of sales transactions.
+During normal working hours, 10 analysts run queries.
+
+During a festival sale, 100 analysts run queries simultaneously.
+
+In a traditional database, the company may need to upgrade server resources to handle the increased workload.
+
+In Snowflake, the company can use Multi-cluster Warehouses to add compute capacity for concurrent queries.
+6. Interview Answer
+Why do we use Snowflake instead of traditional RDBMS?
+
+Snowflake is a cloud-based data platform designed for large-scale data storage and analytics. It separates storage and compute, supports flexible scalability, provides automatic infrastructure management, and supports structured and semi-structured data. It also offers features such as Time Travel and secure data sharing.
+
+Important: Traditional RDBMS is not outdated or useless. It is still widely used for transactional applications (OLTP). Snowflake is particularly useful for analytical workloads (OLAP), data warehousing and large-scale data analytics.
