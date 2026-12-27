@@ -194,3 +194,44 @@ Original Data
      v
    200 MB
  (Compressed)
+
+ Automatic Micro-partitioning and Compression in Snowflake
+Definition:
+
+Snowflake automatically divides table data into multiple micro-partitions and stores the data in a compressed, columnar format. Users do not need to manually create micro-partitions or apply compression.
+Example
+Consider an Employee table containing 2 GB of uncompressed data.
+
+Step 1: Data Insertion
+CREATE TABLE EMPLOYEE (
+    EMP_ID NUMBER,
+    NAME VARCHAR(50),
+    CITY VARCHAR(50)
+);
+
+
+INSERT INTO EMPLOYEE VALUES
+(101, 'Arun', 'Chennai'),
+(102, 'Ravi', 'Bangalore');
+
+
+Step 2: Automatic Micro-partition Creation
+
+Snowflake automatically divides the table data into multiple micro-partitions.
+
+For example:
+Micro-partition	Uncompressed Size
+MP1	500 MB
+MP2	500 MB
+MP3	500 MB
+MP4	500 MB
+Total	2 GB
+Step 3: Automatic Compression
+
+Snowflake automatically compresses the data.
+Micro-partition	Before Compression	After Compression
+MP1	500 MB	200 MB
+MP2	500 MB	200 MB
+MP3	500 MB	200 MB
+MP4	500 MB	200 MB
+Total	2 GB	800 MB
