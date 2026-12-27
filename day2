@@ -236,3 +236,24 @@ MP2	500 MB	200 MB
 MP3	500 MB	200 MB
 MP4	500 MB	200 MB
 Total	2 GB	800 MB
+
+Advantages of Snowflake
+1. Cloud-Based Platform: Snowflake runs on cloud platforms such as AWS, Azure, and Google Cloud. No need to manage physical servers.
+
+2. Separation of Storage and Compute: Storage and Compute are independent. We can scale compute resources without changing storage.
+
+3. Automatic Data Compression: Snowflake automatically compresses data to reduce storage requirements.
+
+4. Automatic Micro-partitioning: Snowflake automatically divides table data into multiple micro-partitions to organize and manage data efficiently.
+
+5. High Query Performance: Columnar storage and micro-partition metadata help improve query performance.
+
+6. Scalability: Snowflake allows users to increase or decrease compute resources based on workload requirements.
+
+7. Data Sharing: Snowflake allows users to securely share data with other Snowflake accounts without creating additional copies.
+
+8. Time Travel: Allows users to access historical data and recover accidentally deleted or modified data within the retention period.
+
+9. Zero-Copy Cloning: Allows users to create copies of databases, schemas, and tables without initially duplicating the underlying storage data.
+
+10. Support for Structured and Semi-Structured Data: Snowflake supports data formats such as CSV, JSON, and Parquet.
