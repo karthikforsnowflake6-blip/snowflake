@@ -397,3 +397,8 @@ Snowflake charges users based on the computing resources and storage they actual
 Users can suspend the Virtual Warehouse when it is not needed, avoiding unnecessary compute costs.
 
 Simple Meaning: Pay only for what you use.
+
+Edition	Time Travel Period	Fail-safe
+Standard	1 Day	7 Days
+Enterprise	Up to 90 Days	7 Days
+Business Critical	Up to 90 Days	7 Days
