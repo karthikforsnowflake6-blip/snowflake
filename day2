@@ -122,7 +122,8 @@ Services Layer = Controls Everything
 Advantages of Columnar Storage in Snowflake
 Definition:
 
-Snowflake stores data internally in a compressed columnar format. This improves query performance by allowing Snowflake to read only the required columns instead of reading all columns.
+Snowflake stores data internally in a compressed columnar format. 
+This improves query performance by allowing Snowflake to read only the required columns instead of reading all columns.
 Example
 Consider an Employee table containing 100 columns and 10 lakh employee records.
 EMP_ID	NAME	CITY	    SALARY	 DEPT
