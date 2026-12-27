@@ -391,7 +391,6 @@ Cloud Provider	   Data Warehouse Service
 AWS	               Amazon Redshift
 Microsoft Azure	   Azure Synapse Analytics
 Google Cloud (GCP) Google BigQuery
-Snowflake	       Snowflake
 
 
 Pay-as-you-use Pricing:
