@@ -12,6 +12,14 @@ A database is a logical container that stores schemas.
 
 What is Schema?
 
+EMPLOYEE_DB
+    |
+    |---- HR_SCHEMA
+              |
+              |---- EMPLOYEE
+              |---- DEPARTMENT
+              |---- SALARY_VIEW
+
 A schema is a logical container inside a database that stores database objects.
 
 What is Table?
