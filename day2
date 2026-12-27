@@ -257,3 +257,65 @@ Advantages of Snowflake
 9. Zero-Copy Cloning: Allows users to create copies of databases, schemas, and tables without initially duplicating the underlying storage data.
 
 10. Support for Structured and Semi-Structured Data: Snowflake supports data formats such as CSV, JSON, and Parquet.
+
+
+Scalability in Snowflake
+Definition:
+
+Scalability is the ability of Snowflake to increase or decrease computing resources based on workload requirements.
+
+Snowflake supports two types of scaling:
+1. Vertical Scaling (Scale Up / Scale Down)
+Definition:
+
+Vertical Scaling is the process of increasing or decreasing the size of a Virtual Warehouse to adjust computing power.
+
+Example:
+
+Suppose a company executes a complex SQL query on a large Employee table.
+- Initially, the company uses an X-Small Warehouse.
+- Query processing requires more computing power.
+- The company increases the Warehouse size to Large.
+X-Small Warehouse
+        |
+        v
+Small Warehouse
+        |
+        v
+Medium Warehouse
+        |
+        v
+Large Warehouse
+
+
+Use Cases:
+- Complex SQL queries.
+- Heavy data processing.
+- Large ETL workloads.
+2. Horizontal Scaling (Scale Out / Scale In)
+Definition:
+
+Horizontal Scaling is the process of increasing or decreasing the number of compute clusters in a Multi-cluster Warehouse to handle concurrent queries.
+
+Example:
+
+Suppose 100 users are accessing company dashboards simultaneously.
+- Initially, one compute cluster handles the queries.
+- When workload increases, Snowflake can add more clusters.
+- Multiple clusters handle concurrent queries.
+Initially:
+
+    Cluster 1
+
+When workload increases:
+
+    Cluster 1
+    Cluster 2
+    Cluster 3
+
+
+Use Cases:
+- Multiple users executing queries simultaneously.
+- Power BI dashboards.
+- Reporting workloads.
+- High concurrent query workloads.
