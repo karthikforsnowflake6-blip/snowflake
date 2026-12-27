@@ -8,7 +8,13 @@ Warehouse is the compute engine used to execute queries and process data.
 
 What is Database?
 
-
+EMPLOYEE_DB
+    |
+    |---- HR_SCHEMA
+    |
+    |---- FINANCE_SCHEMA
+    |
+    |---- SALES_SCHEMA
 
 A database is a logical container that stores schemas.
 
