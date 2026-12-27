@@ -389,3 +389,11 @@ AWS	               Amazon Redshift
 Microsoft Azure	   Azure Synapse Analytics
 Google Cloud (GCP) Google BigQuery
 Snowflake	       Snowflake
+
+
+Pay-as-you-use Pricing:
+
+Snowflake charges users based on the computing resources and storage they actually use. 
+Users can suspend the Virtual Warehouse when it is not needed, avoiding unnecessary compute costs.
+
+Simple Meaning: Pay only for what you use.
