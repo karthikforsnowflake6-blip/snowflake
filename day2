@@ -118,3 +118,43 @@ Storage Layer = Stores Data
 Compute Layer = Runs Queries
 
 Services Layer = Controls Everything
+
+Advantages of Columnar Storage in Snowflake
+Definition:
+
+Snowflake stores data internally in a compressed columnar format. This improves query performance by allowing Snowflake to read only the required columns instead of reading all columns.
+Example
+Consider an Employee table containing 100 columns and 10 lakh employee records.
+EMP_ID	NAME	CITY	SALARY	DEPT
+101	Arun	Chennai	30000	IT
+102	Ravi	Bangalore	40000	HR
+103	Priya	Chennai	50000	IT
+Scenario: We need to retrieve only the CITY column.
+SELECT CITY
+FROM EMPLOYEE
+WHERE CITY = 'Chennai';
+
+
+How Columnar Storage Works
+Snowflake internally organizes data by columns.
+EMP_ID → 101, 102, 103
+
+NAME   → Arun, Ravi, Priya
+
+CITY   → Chennai, Bangalore, Chennai
+
+SALARY → 30000, 40000, 50000
+
+DEPT   → IT, HR, IT
+
+
+Step-by-Step Explanation
+1. The user executes the SQL query.
+2. Snowflake identifies that the query requires only the CITY column.
+3. Snowflake reads the required CITY data from storage.
+4. It applies the filter CITY = 'Chennai'.
+5. It returns the matching records.
+Query Result
+CITY
+Chennai
+Chennai
