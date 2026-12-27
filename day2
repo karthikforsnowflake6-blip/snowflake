@@ -1,7 +1,6 @@
 What is Snowflake?
 
-Snowflake is a cloud-based data warehouse that separates storage and compute for scalable analytics.
-
+"Snowflake is a cloud-based data platform used for storing, processing, and analyzing data."
 What is Warehouse?
 
 Warehouse is the compute engine used to execute queries and process data.
