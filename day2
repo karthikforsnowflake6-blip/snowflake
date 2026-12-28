@@ -402,10 +402,12 @@ Snowflake is particularly useful for analytical workloads (OLAP), data warehousi
 
 
 Cloud Provider vs Data Warehouse
-Cloud Provider	   Data Warehouse Service
-AWS	               Amazon Redshift
-Microsoft Azure	   Azure Synapse Analytics
-Google Cloud (GCP) Google BigQuery
+Cloud Provider	    Data Warehouse Service
+AWS               	Amazon Redshift
+Microsoft Azure  	Azure Synapse Analytics
+Google Cloud (GCP)	Google BigQuery
+AWS / Azure / GCP	Snowflake
+
 
 
 Pay-as-you-use Pricing:
