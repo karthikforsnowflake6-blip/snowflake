@@ -342,6 +342,10 @@ Concurrent Queries  	Depends on server capacity              Multi-cluster scali
                           and configuration	                    
 Maintenance         	More DBA / infrastructure work	        Less infrastructure management
 Pricing	                Depends on license and infrastructure   Pay-as-you-use Pricing
+
+- Concurrent Queries = Multiple queries executing at the same time.
+- Multi-Cluster Warehouse = Helps handle multiple concurrent queries by adding clusters when required.
+
 4. Why Snowflake? (Advantages)
 1. Separation of Storage and Compute
 
