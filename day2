@@ -442,3 +442,26 @@ X-Large	21.6	$43.20	$64.80	$86.40
 2X-Large	43.2	$86.40	$129.60	$172.80
 3X-Large	86.4	$172.80	$259.20	$345.60
 4X-Large	172.8	$345.60	$518.40	$691.20
+
+
+SNOWFLAKE ACCOUNT
+       |
+       |--- COMPUTE
+       |      |
+       |      |--- Warehouses
+       |             |
+       |             |--- MYWH
+       |
+       |--- DATABASES
+       |      |
+       |      |--- MYDB
+       |             |
+       |             |--- MYSCHEMA
+       |                    |
+       |                    |--- Tables
+       |                    |--- Views
+       |
+       |--- WORKSPACES
+              |
+              |--- SQL Worksheets
+              |--- Notebooks
