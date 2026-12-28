@@ -341,7 +341,7 @@ Data Storage	        Row-oriented in many systems        	Columnar storage
 Concurrent Queries  	Depends on server capacity              Multi-cluster scaling support
                           and configuration	                    
 Maintenance         	More DBA / infrastructure work	        Less infrastructure management
-Pricing	                Depends on license and infrastructure	Consumption-based pricing
+Pricing	                Depends on license and infrastructure   Pay-as-you-use Pricing
 4. Why Snowflake? (Advantages)
 1. Separation of Storage and Compute
 
