@@ -332,15 +332,15 @@ Use Cases:
 
 
 3. Main Differences
-Feature	Traditional RDBMS	Snowflake
-Deployment	On-premises or Cloud	Cloud-based
-Storage & Compute	Generally coupled	Separated
-Scaling	May require hardware upgrades	Flexible scaling
-Infrastructure	Often managed by company	Managed by Snowflake
-Data Storage	Row-oriented in many systems	Columnar storage
-Concurrent Queries	Depends on server capacity and configuration	Multi-cluster scaling support
-Maintenance	More DBA / infrastructure work	Less infrastructure management
-Pricing	Depends on license and infrastructure	Consumption-based pricing
+Feature 	          Traditional RDBMS	Snowflake
+Deployment          	On-premises or Cloud	Cloud-based
+Storage & Compute   	Generally coupled	Separated
+Scaling	                May require hardware upgrades	Flexible scaling
+Infrastructure        	Often managed by company	Managed by Snowflake
+Data Storage	        Row-oriented in many systems	Columnar storage
+Concurrent Queries  	Depends on server capacity and configuration	Multi-cluster scaling support
+Maintenance         	More DBA / infrastructure work	Less infrastructure management
+Pricing	                Depends on license and infrastructure	Consumption-based pricing
 4. Why Snowflake? (Advantages)
 1. Separation of Storage and Compute
 
