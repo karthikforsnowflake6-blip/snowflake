@@ -171,7 +171,6 @@ Chennai
 Chennai
 
 1. Micro-partition – Definition
-Correct Definition:
 
 A Micro-partition is a small, automatically created storage unit in Snowflake that stores table data in a compressed, columnar format.
 
@@ -433,17 +432,24 @@ Business Critical   Up to 90 Days      	7 Days
        |
    ACTUAL DATA
 
-   2. Gen2 Warehouse – Cost per hour (AWS)
-Warehouse Size	Credits/hour	Standard ($2)	Enterprise ($3)	Business Critical ($4)
-X-Small	1.35	$2.70	$4.05	$5.40
-Small	2.7	$5.40	$8.10	$10.80
-Medium	5.4	$10.80	$16.20	$21.60
-Large	10.8	$21.60	$32.40	$43.20
-X-Large	21.6	$43.20	$64.80	$86.40
-2X-Large	43.2	$86.40	$129.60	$172.80
-3X-Large	86.4	$172.80	$259.20	$345.60
-4X-Large	172.8	$345.60	$518.40	$691.20
 
+
+
+   2. Gen2 Warehouse – Cost per hour (AWS)
+
+
+Hourly Cost= Credits/hour x Cost per Credit
+
+2. Gen2 Warehouse – Cost per Hour (AWS)
+Warehouse Size	Credits / Hour	Standard ($2)	Enterprise ($3)   	Business Critical ($4)
+X-Small         1.35	            $2.70	        $4.05	           $5.40
+Small	        2.70	            $5.40	        $8.10	           $10.80
+Medium	        5.40             	$10.80	        $16.20	           $21.60
+Large         	10.80	            $21.60	        $32.40	           $43.20
+X-Large      	21.60              	$43.20	        $64.80	           $86.40
+2X-Large     	43.20	            $86.40	        $129.60         	$172.80
+3X-Large	    86.40              	$172.80     	$259.20         	$345.60
+4X-Large     	172.80	            $345.60     	$518.40         	$691.20
 
 SNOWFLAKE ACCOUNT
        |
