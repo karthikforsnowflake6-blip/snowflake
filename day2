@@ -170,7 +170,8 @@ CITY
 Chennai
 Chennai
 
-Micro-partition – Definition:
+1. Micro-partition – Definition
+Correct Definition:
 
 A Micro-partition is a small, automatically created storage unit in Snowflake that stores table data in a compressed, columnar format.
 
@@ -179,10 +180,8 @@ Key Points:
 - Each micro-partition typically contains 50 MB to 500 MB of uncompressed data.
 - A table's data is stored across multiple micro-partitions.
 - Micro-partition metadata helps Snowflake identify the required data and improve query performance.
-
-
-
-What is Uncompressed Data?
+- Micro-partitions are immutable (existing micro-partitions are not modified directly; changes create new micro-partitions).
+2. What is Uncompressed Data?
 Definition:
 
 Uncompressed data refers to the original size of data before applying compression.
@@ -190,26 +189,20 @@ Uncompressed data refers to the original size of data before applying compressio
 Example:
 
 Consider an Employee table containing 1 lakh records.
-- Before compression (Uncompressed Data): 500 MB
-- After compression (Compressed Data): 200 MB
+Data	Size
+Before compression	500 MB
+After compression	200 MB
 Original Data
-     |
-     v
-   500 MB
-(Uncompressed)
-     |
-     v
-  Compression
-     |
-     v
-   200 MB
- (Compressed)
+500 MB
+Uncompressed
+Compression
+200 MB
+Compressed
 
- Automatic Micro-partitioning and Compression in Snowflake
+3. Automatic Micro-partitioning and Compression in Snowflake
 Definition:
 
-Snowflake automatically divides table data into multiple micro-partitions and stores the data 
-in a compressed, columnar format. Users do not need to manually create micro-partitions or apply compression.
+Snowflake automatically divides table data into multiple micro-partitions and stores the data in a compressed, columnar format. Users do not need to manually create micro-partitions or apply compression.
 Example
 Consider an Employee table containing 2 GB of uncompressed data.
 
@@ -220,7 +213,6 @@ CREATE TABLE EMPLOYEE (
     CITY VARCHAR(50)
 );
 
-
 INSERT INTO EMPLOYEE VALUES
 (101, 'Arun', 'Chennai'),
 (102, 'Ravi', 'Bangalore');
@@ -230,7 +222,7 @@ Step 2: Automatic Micro-partition Creation
 
 Snowflake automatically divides the table data into multiple micro-partitions.
 
-For example:
+For illustration:
 Micro-partition	Uncompressed Size
 MP1	500 MB
 MP2	500 MB
@@ -246,6 +238,8 @@ MP2	500 MB	200 MB
 MP3	500 MB	200 MB
 MP4	500 MB	200 MB
 Total	2 GB	800 MB
+Important clarification
+The above sizes are hypothetical examples. Actual micro-partition sizes and compression ratios depend on the data and Snowflake's compression process. Snowflake does not guarantee that 500 MB will always become 200 MB.
 
 Advantages of Snowflake
 1. Cloud-Based Platform: Snowflake runs on cloud platforms such as AWS, Azure, and Google Cloud. No need to manage physical servers.
