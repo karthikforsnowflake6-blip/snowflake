@@ -121,7 +121,12 @@ Example:
 TRUE
 FALSE
 
+6)TIME
+TO STORE TIME VALUES
 
+SYNTAX:TIME
+
+FORMAT:HH:MI:SS
 
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx;
 
