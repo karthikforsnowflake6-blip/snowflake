@@ -124,6 +124,9 @@ TRUNCATE TABLE EMPLOYEES;
 SELECT * 
 FROM EMPLOYEES;(NO ROWS SELECTED)
 
+NOW U R TABLE IS EMPTY BUT UCAN SEE THE DATA USING TIME TRAVEL
+
+
 TIME TRAVEL:
 ++++++++++++
 Time Travel allows access to historical data of a table within a retention period(24 HRS), even after DELETE or TRUNCATE operations.
@@ -137,7 +140,6 @@ EX:
 SELECT *
 FROM EMPLOYEES AT(OFFSET=>-SECONDS);
 
-NOW U R TABLE IS EMPTY BUT UCAN SEE THE DATA USING TIME TRAVEL
 
 TRUNCATED DATA WE CAN STORE IN TABLE?:
 ?????????????????????????????????????
